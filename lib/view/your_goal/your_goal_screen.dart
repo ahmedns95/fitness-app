@@ -1,4 +1,4 @@
-import 'package:carousel_slider/carousel_slider.dart';
+import 'package:carousel_slider/carousel_slider.dart' as carousel_slider;
 import 'package:fitnessapp/utils/app_colors.dart';
 import 'package:fitnessapp/view/login/login_screen.dart';
 import 'package:fitnessapp/view/welcome/welcome_screen.dart';
@@ -34,7 +34,7 @@ class _YourGoalScreenState extends State<YourGoalScreen> {
       "image": "assets/images/goal_3.png"
     }
   ];
-  CarouselController carouselController = CarouselController();
+  carousel_slider.CarouselController carouselController = carousel_slider.CarouselController();
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +45,7 @@ class _YourGoalScreenState extends State<YourGoalScreen> {
         child: Stack(
           children: [
             Center(
-              child: CarouselSlider(
+              child: carousel_slider.CarouselSlider(
                 items: pageList.map((obj) => Container(
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(22),
@@ -98,7 +98,7 @@ class _YourGoalScreenState extends State<YourGoalScreen> {
                         ))
                     .toList(),
                 carouselController: carouselController,
-                options: CarouselOptions(
+                options: carousel_slider.CarouselOptions(
                   autoPlay: false,
                   enlargeCenterPage: true,
                   viewportFraction: 0.7,
